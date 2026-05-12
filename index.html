@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klietenlohnde Ohvicial Siete</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+        :root {
+            --flag-gold: #f1b000;
+            --flag-green: #0a7042;
+            --flag-white: #ffffff;
+        }
+
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            margin: 0;
+        }
+
+        h1, h2, h3, .national-font {
+            font-family: 'Cinzel', serif;
+        }
+
+        .flag-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: -1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .flag-stripe {
+            width: 100%;
+            height: 33.33%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stripe-gold { background-color: var(--flag-gold); }
+        .stripe-green { background-color: var(--flag-green); position: relative; }
+        .stripe-white { background-color: var(--flag-white); }
+
+        .cross {
+            width: 100px;
+            height: 100px;
+            background-color: black;
+            clip-path: polygon(35% 0%, 65% 0%, 65% 35%, 100% 35%, 100% 65%, 65% 65%, 65% 100%, 35% 100%, 35% 65%, 0% 65%, 0% 35%, 35% 35%);
+        }
+
+        .content-section {
+            position: relative;
+            z-index: 10;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 80px 20px;
+            margin-top: 70vh;
+            box-shadow: 0 -50px 100px rgba(0,0,0,1);
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2.5rem;
+        }
+
+        .survey-btn {
+            background: white;
+            color: black;
+            font-weight: 900;
+            padding: 1.25rem;
+            border-radius: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            display: block;
+            text-align: center;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            text-decoration: none;
+        }
+
+        .survey-btn:hover {
+            background: var(--flag-gold);
+            transform: translateY(-2px);
+        }
+
+        .citizen-tag {
+            padding: 6px 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 99px;
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flag-bg">
+        <div class="flag-stripe stripe-gold"></div>
+        <div class="flag-stripe stripe-green"><div class="cross"></div></div>
+        <div class="flag-stripe stripe-white"></div>
+    </div>
+
+    <!-- Hero -->
+    <section class="h-[70vh] flex items-center justify-center text-center px-4">
+        <div class="space-y-4">
+            <h1 class="text-3xl md:text-5xl font-bold tracking-[0.3em] uppercase drop-shadow-2xl">Klietenlohnde</h1>
+            <p class="text-[10px] tracking-[0.6em] font-light opacity-50 uppercase">The Sovereign People's Republic</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="content-section">
+        <div class="max-w-4xl mx-auto space-y-24">
+            
+            <!-- National Motto -->
+            <div class="text-center space-y-10">
+                <p class="text-xl md:text-2xl italic font-light leading-relaxed text-gray-200">
+                    "Dis lohnde biear biemahktard zei en man wir willan foer elkander toe sie vellken, toe hapfan en plas toe sie diede."
+                </p>
+                <div class="w-16 h-0.5 bg-gold mx-auto opacity-30"></div>
+                <p class="text-sm text-gray-500 max-w-2xl mx-auto tracking-wide leading-relaxed">
+                    This country was originally formed by a man who wanted for everyone to have a place to call home and for people to be happy, and for people to be themselves.
+                </p>
+            </div>
+
+            <!-- Manual Citizen Registry -->
+            <div class="glass-card text-center">
+                <h3 class="national-font text-gray-500 uppercase tracking-widest text-[9px] mb-8">Royal Registry</h3>
+                <div class="flex flex-wrap gap-3 justify-center min-h-[40px]">
+                    <!-- MANUALLY ADD CITIZENS HERE -->
+                    <div class="citizen-tag">The Sovereign</div>
+                    <div class="citizen-tag">Citizen 1</div>
+                    <div class="citizen-tag">Citizen 2</div>
+                    <!-- END OF LIST -->
+                </div>
+            </div>
+
+            <!-- Citizenship Survey Link -->
+            <div class="glass-card max-w-xl mx-auto border-gold/20 bg-gold/5">
+                <h2 class="text-lg text-center mb-6 national-font tracking-[0.2em] uppercase">Become a Citizen</h2>
+                <p class="text-center text-xs text-gray-400 mb-10 leading-relaxed uppercase tracking-widest">
+                    Your petition must be formally reviewed by the Throne. Complete the official survey below to begin your journey.
+                </p>
+                <a href="https://forms.cloud.microsoft/e/eRHiYXfXab?origin=lprLink" target="_blank" class="survey-btn">
+                    Begin Application
+                </a>
+            </div>
+
+            <footer class="text-center opacity-30 text-[8px] py-20 tracking-[0.4em] uppercase border-t border-white/5">
+                © Klietenlohnde Official Government Siete
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
